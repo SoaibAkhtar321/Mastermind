@@ -176,7 +176,7 @@ export function HeroBannerCarousel() {
 
                   {/* Highlight Bullets */}
                   <ul className="flex flex-wrap gap-1.5 sm:gap-2 pt-0.5">
-                    {slide.pills.slice(0, 4).map((pill) => (
+                    {slide.pills.slice(0, 6).map((pill) => (
                       <li
                         key={pill}
                         className="inline-flex items-center gap-1.5 rounded-full border border-white/30 bg-[#0F2A6B]/65 px-2.5 sm:px-3 py-1 text-[11px] sm:text-xs font-semibold text-white leading-tight"

@@ -37,7 +37,7 @@ const programMeta: Record<
   'spoken-english': {
     icon: MessageSquare,
     focusLine:
-      '4 levels: Kids, Beginners or Intermediates, Advanced Level & Interview Mastery with Personality Skill Development Program',
+      '5 levels: Kids, Beginner Level, Intermediate Level, Advanced Level & Interview Mastery with Personality Skill Development Program',
   },
   'be-bca-diploma': {
     icon: GraduationCap,

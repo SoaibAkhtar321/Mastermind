@@ -912,11 +912,11 @@ export function generateLlmsTxt(baseUrl?: string): string {
     ...(safeEmail ? [`- Help & Support Email: ${safeEmail}`] : []),
     ...socialLinks.map((item) => `- Official ${item.label}: ${item.url}`),
     `- Faculty: ${siteConfig.lecturers.map((l) => `${l.name} (${l.qualification}, ${l.experience})`).join('; ')}`,
-    `- Course Priority Order: 1. Competitive Exam English (Grammar & Language Skills) | 2. Spoken English Classes (4 Levels) | 3. B.E, B.Com & Diploma Core Subjects | 4. Classes 6th to 10th (All Subjects)`,
+    `- Course Priority Order: 1. Competitive Exam English (Grammar & Language Skills) | 2. Spoken English Classes (5 Levels) | 3. B.E, B.Com & Diploma Core Subjects | 4. Classes 6th to 10th (All Subjects)`,
     '',
     '## Courses (Listed in Priority Order)',
     `- [1. Competitive Exam English — Grammar & Language Skills](${link('/competitive-exam-english-belagavi')}): Comprehensive English grammar training for COMPETITIVE EXAM ASPIRANTS covering Complete Grammar Concepts, Exam-Oriented Practice, and Mock Tests & Assessments. Mode: Online & Offline.`,
-    `- [2. Spoken English Classes](${link('/spoken-english-classes-belagavi')}): For KIDS, HOUSEWIVES, FRESHERS, JOB SEEKERS & STUDENTS. Four levels: Kids (2 months), Beginners or Intermediates (2–3 months), Advanced Level (2–3 months), and ${INTERVIEW_PROGRAM_NAME} (2 months). Mode: Online & Offline across India.`,
+    `- [2. Spoken English Classes](${link('/spoken-english-classes-belagavi')}): For KIDS, HOUSEWIVES, FRESHERS, JOB SEEKERS & STUDENTS. Five step-by-step levels: Kids (2 months), Beginner Level (2–3 months), Intermediate Level (2–3 months), Advanced Level (2–3 months), and ${INTERVIEW_PROGRAM_NAME} (2 months). Mode: Online & Offline across India.`,
     `- [3. B.E, B.Com & Diploma Core Subjects](${link('/be-bca-diploma-classes-belagavi')}): Dedicated core subject coaching for college students taught by qualified B.E graduate lecturers. Mode: Online & Offline across India.`,
     `- [4. Classes 6th to 10th — All Subjects](${link('/school-tuition-classes-6-to-10-belagavi')}): All subjects covered across CBSE, ICSE, KVS and State Board with strong fundamentals and exam revision. Mode: Online & Offline.`,
     `- [${INTERVIEW_PROGRAM_NAME}](${link('/interview-mastery-personality-development-belagavi')}): 2-month practical program covering self-introduction, HR & common interview Q&A, Group Discussion (GD) sessions, one-on-one & panel mock interviews, body language, voice modulation, grooming, and overcoming stage fear. Mode: Online & Offline.`,
@@ -955,7 +955,7 @@ export function generateLlmsFullTxt(baseUrl?: string): string {
         p.id === 'competitive-exam-english'
           ? 'Complete Grammar Concepts, Exam-Oriented Practice, Mock Tests & Assessments'
           : p.id === 'spoken-english'
-            ? `4 Levels: Kids, Beginners/Intermediates, Advanced & ${INTERVIEW_PROGRAM_NAME}`
+            ? `5 Levels: Kids, Beginner Level, Intermediate Level, Advanced Level & ${INTERVIEW_PROGRAM_NAME}`
             : p.id === 'be-bca-diploma'
               ? 'B.E, B.Com & Diploma Core Subjects'
               : 'All Subjects (CBSE, ICSE, KVS & State Board)';

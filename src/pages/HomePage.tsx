@@ -15,6 +15,7 @@ import {
   Mail,
   MapPin,
   MessageCircle,
+  MessageSquare,
   Navigation,
   Phone,
   Smile,
@@ -65,7 +66,7 @@ const posterCardStyles: Record<
     btnClass: string;
     posterTitle: string;
     posterSub: string;
-    caption: string;
+    bulletItems: string[];
     photo: string;
     alt: string;
   }
@@ -78,8 +79,12 @@ const posterCardStyles: Record<
     btnClass: 'bg-[var(--gold)] text-[var(--ink)]',
     posterTitle: 'COMPETITIVE EXAM ENGLISH',
     posterSub: 'Grammar & Language Skills · Online & Offline',
-    caption:
-      'Complete Grammar Concepts, Exam-Oriented Practice & Mock Tests for COMPETITIVE EXAM ASPIRANTS',
+    bulletItems: [
+      'Complete Grammar Concepts',
+      'Exam-Oriented Practice',
+      'Mock Tests & Assessments',
+      'For COMPETITIVE EXAM ASPIRANTS',
+    ],
     photo: siteConfig.mediaSlots.competitiveExamVisual,
     alt: 'Competitive exam aspirants practising English grammar and timed mock tests in a bright classroom',
   },
@@ -90,9 +95,14 @@ const posterCardStyles: Record<
     curveFill: '#E9BF5A',
     btnClass: 'bg-white text-[var(--navy)]',
     posterTitle: 'SPOKEN ENGLISH',
-    posterSub: '4 Levels · Online & Offline Across India',
-    caption:
-      'Kids, Beginners/Intermediates, Advanced & Interview Mastery with Personality Skill Development Program',
+    posterSub: '5 Levels · Online & Offline Across India',
+    bulletItems: [
+      'Kids',
+      'Beginner Level',
+      'Intermediate Level',
+      'Advanced Level',
+      'Interview Mastery with Personality Skill Development Program',
+    ],
     photo: siteConfig.mediaSlots.spokenEnglishVisual,
     alt: 'Learners practising spoken English conversation in a bright study room',
   },
@@ -104,7 +114,12 @@ const posterCardStyles: Record<
     btnClass: 'bg-[var(--gold)] text-[var(--ink)]',
     posterTitle: 'B.E, B.COM & DIPLOMA',
     posterSub: 'Core Subjects · Online & Offline',
-    caption: 'Core subject coaching by qualified B.E graduate lecturers',
+    bulletItems: [
+      'B.E Core Subjects',
+      'B.Com Core Subjects',
+      'Diploma Core Subjects',
+      'Qualified B.E Graduate Lecturers',
+    ],
     photo: siteConfig.mediaSlots.beBcaDiplomaVisual,
     alt: 'College learners collaborating over technical notebooks and a laptop',
   },
@@ -115,8 +130,15 @@ const posterCardStyles: Record<
     curveFill: '#FFFFFF',
     btnClass: 'bg-[var(--ink)] text-white',
     posterTitle: 'CLASSES 6TH TO 10TH',
-    posterSub: 'All Subjects · CBSE, ICSE, KVS, State',
-    caption: 'All school subjects with strong basics & exam preparation (Online & Offline)',
+    posterSub: 'All Subjects · Online & Offline',
+    bulletItems: [
+      'All Subjects Covered',
+      'CBSE',
+      'ICSE',
+      'KVS',
+      'State Board',
+      'Online & Offline Available',
+    ],
     photo: siteConfig.mediaSlots.schoolTuitionVisual,
     alt: 'School learners studying textbooks and writing notes at a wooden desk',
   },
@@ -128,13 +150,17 @@ const posterCardStyles: Record<
     btnClass: 'bg-[var(--gold)] text-[var(--ink)]',
     posterTitle: 'INTERVIEW MASTERY WITH PERSONALITY SKILL DEVELOPMENT',
     posterSub: 'Online & Offline · 2 Months',
-    caption: 'Self-introduction, GD sessions, mock interviews & body language',
+    bulletItems: [
+      'Self-introduction & HR Q&A',
+      'Group Discussion (GD) sessions',
+      'Mock interviews & body language',
+    ],
     photo: siteConfig.mediaSlots.interviewMasteryVisual,
     alt: 'Graduate practising clear answers during a mock interview session',
   },
 };
 
-const levelIcons = [Smile, BookOpen, Award, Briefcase];
+const levelIcons = [Smile, BookOpen, MessageSquare, Award, Briefcase];
 
 const glanceTabOrder: { id: ProgramItem['id']; label: string }[] = [
   { id: 'competitive-exam-english', label: 'Competitive Exam English' },
@@ -177,7 +203,7 @@ export function HomePage() {
     siteConfig.programs.find((p) => p.id === activeTabId) ?? siteConfig.programs[0];
 
   const activeDetailItems: string[] = activeProgram.boards?.length
-    ? activeProgram.boards.map((board) => `${board} — All Subjects`)
+    ? ['All Subjects Covered', ...activeProgram.boards]
     : activeProgram.batches?.length
       ? activeProgram.batches.map((b) => b.level)
       : activeProgram.curriculum?.length
@@ -187,7 +213,7 @@ export function HomePage() {
   const activeBoardsLabel = activeProgram.boards?.length
     ? 'Subjects & Boards'
     : activeProgram.batches?.length
-      ? 'Four Levels'
+      ? 'Five Levels'
       : activeProgram.id === 'competitive-exam-english'
         ? 'Course Highlights'
         : 'Core Tracks';
@@ -278,10 +304,14 @@ export function HomePage() {
                       </span>
                     </Link>
 
-                    {/* Short Caption Underneath Each Card */}
-                    <p className="mt-2 px-0.5 text-xs sm:text-sm font-medium leading-snug text-[var(--muted)] text-center">
-                      <FormatOrdinals text={style.caption} />
-                    </p>
+                    {/* Bulleted Highlights Underneath Each Card */}
+                    <ul className="mt-2.5 list-disc pl-4 space-y-1 text-xs sm:text-sm font-medium leading-snug text-[var(--muted)] marker:text-[var(--royal)] text-left">
+                      {style.bulletItems.map((item) => (
+                        <li key={item}>
+                          <FormatOrdinals text={item} />
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 </Reveal>
               );
@@ -414,20 +444,32 @@ export function HomePage() {
                       Spoken English for Every Level
                     </h2>
 
-                    {/* Highlighted Capitalized Audience Bullet List */}
-                    <div className="rounded-2xl bg-[var(--navy)] p-4 sm:p-5 text-white">
-                      <p className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--gold)]">
-                        Spoken English Is For Everyone
-                      </p>
-                      <ul className="mt-2.5 grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-1.5 list-disc pl-5 text-sm sm:text-base font-extrabold tracking-wide text-white marker:text-[var(--gold)]">
-                        {SPOKEN_ENGLISH_AUDIENCE.map((group) => (
-                          <li key={group}>{group}</li>
-                        ))}
-                      </ul>
+                    {/* Highlighted Capitalized Audience & 5 Step-by-Step Levels Bullet Box */}
+                    <div className="rounded-2xl bg-[var(--navy)] p-4 sm:p-5 text-white grid grid-cols-1 gap-4 sm:grid-cols-2">
+                      <div>
+                        <p className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--gold)]">
+                          Spoken English Is For Everyone
+                        </p>
+                        <ul className="mt-2.5 grid grid-cols-2 gap-x-4 gap-y-1.5 list-disc pl-5 text-sm sm:text-base font-extrabold tracking-wide text-white marker:text-[var(--gold)]">
+                          {SPOKEN_ENGLISH_AUDIENCE.map((group) => (
+                            <li key={group}>{group}</li>
+                          ))}
+                        </ul>
+                      </div>
+                      <div className="sm:border-l sm:border-white/15 sm:pl-5">
+                        <p className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--gold)]">
+                          Five Step-by-Step Levels
+                        </p>
+                        <ul className="mt-2.5 list-disc pl-5 space-y-1 text-sm font-bold text-white marker:text-[var(--gold)]">
+                          {spokenEnglishBatches.map((b) => (
+                            <li key={b.level}>{b.level}</li>
+                          ))}
+                        </ul>
+                      </div>
                     </div>
                   </div>
 
-                  {/* Four Level Tiles with Bulleted Points */}
+                  {/* Five Level Tiles with Bulleted Points */}
                   <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
                     {spokenEnglishBatches.map((batch, idx) => {
                       const Icon = levelIcons[idx] ?? BookOpen;
@@ -482,7 +524,7 @@ export function HomePage() {
                   <div className="flex flex-wrap items-center gap-3">
                     <button
                       type="button"
-                      onClick={() => openEnquiryModal('Spoken English (Beginners or Intermediates)')}
+                      onClick={() => openEnquiryModal('Spoken English (Beginner Level)')}
                       className="btn-cta inline-flex min-h-[48px] items-center gap-2 rounded-xl px-6 py-2.5 text-sm sm:text-base font-bold cursor-pointer whitespace-nowrap"
                     >
                       <span>Enquire Now</span>

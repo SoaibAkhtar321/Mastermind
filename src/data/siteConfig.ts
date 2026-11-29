@@ -185,9 +185,9 @@ export const siteConfig = {
   tagline: 'Learn · Practice · Excel',
   subline: 'Education is food to a hungry soul.',
   canonicalDescription:
-    'MASTERMIND ACADEMY is a coaching institute in Nehru Nagar, 2nd Cross, Belagavi, Karnataka (open 7:00 AM to 8:30 PM), offering Online and Offline classes across Belagavi and India across four dedicated programs: Competitive Exam English (Grammar & Language Skills for competitive examinations), Spoken English classes (Kids, Beginners or Intermediates, Advanced Level, and Interview Mastery with Personality Skill Development Program), core subjects for B.E, B.Com and Diploma students, and all subjects for Classes 6th to 10th (CBSE, ICSE, KVS and State Board).',
+    'MASTERMIND ACADEMY is a coaching institute in Nehru Nagar, 2nd Cross, Belagavi, Karnataka (open 7:00 AM to 8:30 PM), offering Online and Offline classes across Belagavi and India across four dedicated programs: Competitive Exam English (Grammar & Language Skills for competitive examinations), Spoken English classes across 5 levels (Kids, Beginner Level, Intermediate Level, Advanced Level, and Interview Mastery with Personality Skill Development Program), core subjects for B.E, B.Com and Diploma students, and all subjects for Classes 6th to 10th (CBSE, ICSE, KVS and State Board).',
   lastUpdated: 'November 2026',
-  lastUpdatedIso: '2026-11-26',
+  lastUpdatedIso: '2026-11-29',
 
   // Recoloured official logo on clean white background + original file fallback
   brand: {
@@ -254,16 +254,17 @@ export const siteConfig = {
       eyebrow: 'NEHRU NAGAR, 2ND CROSS, BELAGAVI · 7:00 AM – 8:30 PM',
       headline: 'SPOKEN ENGLISH CLASSES',
       subline:
-        'Online and Offline available across India — for KIDS, HOUSEWIVES, FRESHERS, JOB SEEKERS & STUDENTS.',
+        'Step-by-step Spoken English across 5 levels (Online & Offline across India) — for KIDS, HOUSEWIVES, FRESHERS, JOB SEEKERS & STUDENTS.',
       pills: [
         'Kids',
-        'Beginners / Intermediates',
+        'Beginner Level',
+        'Intermediate Level',
         'Advanced Level',
         'Interview Mastery with Personality Skill Development Program',
       ],
       ctaLabel: 'Enquire Now',
       ctaHref: '/spoken-english-classes-belagavi',
-      enquiryProgram: 'Spoken English (Beginners or Intermediates)',
+      enquiryProgram: 'Spoken English (Beginner Level)',
       image: '/images/spoken-english.webp',
       imageAlt: 'Learners practising spoken English conversation together in a bright study room',
       transparentCutout: false,
@@ -287,8 +288,8 @@ export const siteConfig = {
       programId: 'school-tuition',
       eyebrow: 'SCHOOL TUITION · ALL SUBJECTS · ONLINE & OFFLINE',
       headline: 'CLASSES 6TH TO 10TH',
-      subline: 'All subjects covered for CBSE, ICSE, KVS and State Board students.',
-      pills: ['All Subjects', 'CBSE & ICSE', 'KVS & State Board'],
+      subline: 'All subjects covered separately for CBSE, ICSE, KVS and State Board students.',
+      pills: ['All Subjects', 'CBSE', 'ICSE', 'KVS', 'State Board'],
       ctaLabel: 'Explore Tuition',
       ctaHref: '/school-tuition-classes-6-to-10-belagavi',
       enquiryProgram: 'Classes 6th to 10th (All Subjects)',
@@ -309,10 +310,10 @@ export const siteConfig = {
     },
     {
       id: 'levels',
-      display: '4',
-      countTarget: 4,
+      display: '5',
+      countTarget: 5,
       label: 'Spoken English Levels',
-      sublabel: 'Including Interview Mastery with Personality Skill Development Program',
+      sublabel: 'Kids, Beginner, Intermediate, Advanced & Interview Mastery',
     },
     {
       id: 'classes',
@@ -382,10 +383,10 @@ export const siteConfig = {
   hero: {
     headline: 'Confidence in English. Strength in studies. Readiness for competitive exams and interviews.',
     subcopy:
-      'At MASTERMIND ACADEMY in Nehru Nagar, 2nd Cross, Belagavi (Online and Offline available across India), we offer Competitive Exam English (Grammar & Language Skills), Spoken English classes (4 levels including Interview Mastery with Personality Skill Development Program), core subjects for B.E, B.Com and Diploma students, and all subjects for Classes 6th to 10th.',
+      'At MASTERMIND ACADEMY in Nehru Nagar, 2nd Cross, Belagavi (Online and Offline available across India), we offer Competitive Exam English (Grammar & Language Skills), Spoken English classes (5 levels including Beginner, Intermediate, Advanced & Interview Mastery with Personality Skill Development Program), core subjects for B.E, B.Com and Diploma students, and all subjects for Classes 6th to 10th.',
     highlights: [
       'Competitive Exam English — Grammar & Language Skills (Complete Grammar Concepts, Exam-Oriented Practice, Mock Tests & Assessments)',
-      'Spoken English (Kids, Beginners or Intermediates, Advanced Level & Interview Mastery with Personality Skill Development Program)',
+      'Spoken English (Kids, Beginner Level, Intermediate Level, Advanced Level & Interview Mastery with Personality Skill Development Program)',
       'Core subjects for B.E, B.Com and Diploma students',
       'Classes 6th to 10th — All Subjects (CBSE, ICSE, KVS, State Board)',
       'Online and Offline available across India · Open 7:00 AM to 8:30 PM',
@@ -425,7 +426,7 @@ export const siteConfig = {
     {
       title: 'Four focused competitive, communication & academic tracks',
       detail:
-        'Competitive Exam English (Grammar & Language Skills), Spoken English classes across 4 levels (including Interview Mastery with Personality Skill Development Program), core subjects for B.E, B.Com and Diploma students, and all subjects from Class 6th to 10th (CBSE, ICSE, KVS, State Board).',
+        'Competitive Exam English (Grammar & Language Skills), Spoken English classes across 5 levels (Kids, Beginner Level, Intermediate Level, Advanced Level, and Interview Mastery with Personality Skill Development Program), core subjects for B.E, B.Com and Diploma students, and all subjects from Class 6th to 10th (CBSE, ICSE, KVS, State Board).',
     },
     {
       title: 'Online and Offline available across India',
@@ -454,7 +455,7 @@ export const siteConfig = {
       'COMPETITIVE EXAM ASPIRANTS, Spoken English learners (KIDS, HOUSEWIVES, FRESHERS, JOB SEEKERS, STUDENTS), College students (B.E, B.Com, Diploma Core Subjects), and School students (Classes 6th to 10th — All Subjects)',
     mode: 'Online and Offline available (Nehru Nagar, 2nd Cross, Belagavi & Across India)',
     duration:
-      'Structured exam-oriented batches for Competitive Exam English; 2 to 3 months for Spoken English (4 levels); ongoing academic support for B.E, B.Com & Diploma and Classes 6th to 10th',
+      'Structured exam-oriented batches for Competitive Exam English; 2 to 3 months for Spoken English (5 levels); ongoing academic support for B.E, B.Com & Diploma and Classes 6th to 10th',
     location: 'Nehru Nagar, 2nd Cross, Belagavi, Karnataka 590010 & Online across India',
     howToEnrol: 'Call 90194 16236 or 81239 50627, send a WhatsApp enquiry, or visit the centre',
   },
@@ -528,10 +529,10 @@ export const siteConfig = {
       title: 'Spoken English Classes (Online and Offline)',
       seoTitle: 'Spoken English Classes in Belagavi | MASTERMIND ACADEMY',
       seoDescription:
-        'Join Online & Offline Spoken English classes across India for Kids, Housewives, Freshers & Job Seekers. 4 levels including Interview Mastery. Enrol today.',
+        'Join Online & Offline Spoken English classes across India for Kids, Housewives, Freshers & Job Seekers. 5 levels including Interview Mastery. Enrol today.',
       h1: 'Spoken English Classes — Online and Offline Across India',
       summary:
-        'Spoken English is for everyone: KIDS, HOUSEWIVES, FRESHERS, JOB SEEKERS and STUDENTS. Four structured levels — Kids, Beginners or Intermediates, Advanced Level, and Interview Mastery with Personality Skill Development Program — with Online and Offline available.',
+        'Spoken English is for everyone: KIDS, HOUSEWIVES, FRESHERS, JOB SEEKERS and STUDENTS. Five step-by-step levels — Kids, Beginner Level, Intermediate Level, Advanced Level, and Interview Mastery with Personality Skill Development Program — with Online and Offline available.',
       whoItIsFor:
         'Spoken English is for everyone: KIDS, HOUSEWIVES, FRESHERS, JOB SEEKERS, STUDENTS.',
       whoItIsForList: [...SPOKEN_ENGLISH_AUDIENCE],
@@ -551,14 +552,26 @@ export const siteConfig = {
           courseModeSchema: 'blended',
         },
         {
-          level: 'Beginners or Intermediates',
+          level: 'Beginner Level',
           mode: 'Online and Offline available',
           duration: '2 to 3 months',
-          focus: 'Fluency, grammar in daily use and comfortable everyday conversation.',
+          focus: 'Step-by-step English basics, simple sentences and overcoming initial hesitation.',
           highlights: [
-            'Practical grammar for daily speaking',
-            'Everyday conversation & hesitation removal',
-            'Listening, speaking & daily dialogue practice',
+            'Step-by-step foundational grammar & sentence structure',
+            'Daily-use vocabulary & polite everyday phrases',
+            'Guided speaking practice to remove hesitation',
+          ],
+          courseModeSchema: 'blended',
+        },
+        {
+          level: 'Intermediate Level',
+          mode: 'Online and Offline available',
+          duration: '2 to 3 months',
+          focus: 'Natural fluency, practical grammar in daily use and comfortable conversation.',
+          highlights: [
+            'Practical tenses & grammar accuracy while speaking',
+            'Real-life dialogues & active listening practice',
+            'Expressing thoughts clearly in everyday & social settings',
           ],
           courseModeSchema: 'blended',
         },
@@ -586,13 +599,13 @@ export const siteConfig = {
         },
       ],
       whatsappMessage:
-        'Hello MASTERMIND ACADEMY, I would like details about Spoken English classes (Kids / Beginners or Intermediates / Advanced Level / Interview Mastery with Personality Skill Development Program) — Online / Offline.',
+        'Hello MASTERMIND ACADEMY, I would like details about Spoken English classes (Kids / Beginner Level / Intermediate Level / Advanced Level / Interview Mastery with Personality Skill Development Program) — Online / Offline.',
       atAGlance: {
         whoItIsFor: 'KIDS, HOUSEWIVES, FRESHERS, JOB SEEKERS, STUDENTS',
         whoItIsForList: [...SPOKEN_ENGLISH_AUDIENCE],
         mode: 'Online and Offline available',
         duration:
-          'Kids & Interview Mastery with Personality Skill Development Program: 2 months. Beginners or Intermediates & Advanced Level: 2 to 3 months',
+          'Kids & Interview Mastery with Personality Skill Development Program: 2 months. Beginner Level, Intermediate Level & Advanced Level: 2 to 3 months',
         location: 'Nehru Nagar, 2nd Cross, Belagavi, Karnataka 590010 & Online across India',
         howToEnrol: 'Call 90194 16236 / 81239 50627 or send a WhatsApp enquiry',
       },
@@ -602,12 +615,12 @@ export const siteConfig = {
           directAnswer:
             'Spoken English is for everyone: KIDS, HOUSEWIVES, FRESHERS, JOB SEEKERS and STUDENTS. Classes at MASTERMIND ACADEMY (Nehru Nagar, 2nd Cross, Belagavi) are available both Online across India and Offline at our centre, taught by qualified B.E graduate lecturers.',
           detail:
-            'Our four Spoken English levels cover Kids, Beginners or Intermediates, Advanced Level, and Interview Mastery with Personality Skill Development Program, giving every learner personal attention until they speak comfortably.',
+            'Our five step-by-step Spoken English levels cover Kids, Beginner Level, Intermediate Level, Advanced Level, and Interview Mastery with Personality Skill Development Program, giving every learner personal attention until they speak comfortably.',
         },
         {
           question: 'What are the levels in the Spoken English course at MASTERMIND ACADEMY?',
           directAnswer:
-            'Spoken English at MASTERMIND ACADEMY includes four levels — all with Online and Offline options available: Kids (2 months), Beginners or Intermediates (2 to 3 months), Advanced Level (2 to 3 months), and Interview Mastery with Personality Skill Development Program (2 months).',
+            'Spoken English at MASTERMIND ACADEMY includes five step-by-step levels — all with Online and Offline options available: Kids (2 months), Beginner Level (2 to 3 months), Intermediate Level (2 to 3 months), Advanced Level (2 to 3 months), and Interview Mastery with Personality Skill Development Program (2 months).',
           detail:
             'Short, goal-based courses keep every learner focused on steady improvement week after week, with regular speaking practice in each session.',
         },
@@ -685,20 +698,35 @@ export const siteConfig = {
       whoItIsFor: 'SCHOOL STUDENTS from Class 6th to 10th (All Subjects)',
       whoItIsForList: [
         'CLASS 6TH STUDENTS',
-        'CLASS 7TH & 8TH STUDENTS',
-        'CLASS 9TH & 10TH BOARD STUDENTS',
-        'CBSE, ICSE, KVS & STATE BOARD LEARNERS',
+        'CLASS 7TH STUDENTS',
+        'CLASS 8TH STUDENTS',
+        'CLASS 9TH STUDENTS',
+        'CLASS 10TH STUDENTS',
       ],
       mode: 'Online and Offline available (Nehru Nagar, 2nd Cross, Belagavi & Across India · Open 7:00 AM to 8:30 PM)',
       duration: 'Academic year guidance and exam preparation',
       boards: ['CBSE', 'ICSE', 'KVS', 'State Board'],
+      curriculum: [
+        'All Subjects Covered (Classes 6th to 10th)',
+        'CBSE',
+        'ICSE',
+        'KVS',
+        'State Board',
+        'Strong Fundamentals & Concept Clarity',
+        'Regular Doubt Clearing & Personal Attention',
+        'Timely Syllabus Completion & Exam Revision',
+        'Online & Offline Available',
+      ],
       whatsappMessage:
         'Hello MASTERMIND ACADEMY, I would like to enquire about Classes 6th to 10th all subjects tuition (CBSE / ICSE / KVS / State Board) — Online / Offline.',
       atAGlance: {
         whoItIsFor: 'SCHOOL STUDENTS from Class 6th to 10th covering all subjects',
         whoItIsForList: [
           'CLASS 6TH TO 10TH STUDENTS',
-          'CBSE, ICSE, KVS & STATE BOARD',
+          'CBSE',
+          'ICSE',
+          'KVS',
+          'STATE BOARD',
         ],
         mode: 'Online and Offline available (7:00 AM to 8:30 PM)',
         duration: 'Ongoing academic guidance and exam revision',
@@ -787,14 +815,17 @@ export const siteConfig = {
       role: 'Lecturer, MASTERMIND ACADEMY',
       experience: '10+ years of prior HR experience & teaching experience',
       focusArea:
-        'Competitive Exam English (Grammar & Language Skills), Spoken English (All 4 Levels) & Interview Mastery with Personality Skill Development Program',
+        'Competitive Exam English (Grammar & Language Skills), Spoken English (All 5 Levels) & Interview Mastery with Personality Skill Development Program',
       teachesList: [
         'Competitive Exam English — Grammar & Language Skills (Complete Grammar Concepts, Exam-Oriented Practice, Mock Tests & Assessments)',
-        'Spoken English — Kids, Beginners or Intermediates & Advanced Level',
+        'Spoken English — Kids',
+        'Spoken English — Beginner Level',
+        'Spoken English — Intermediate Level',
+        'Spoken English — Advanced Level',
         INTERVIEW_PROGRAM_NAME,
         'Self-introduction, Group Discussion (GD) sessions, mock interviews & body language',
       ],
-      bio: 'Laxmi (B.E) has 10+ years of prior professional experience working in HR, along with hands-on experience in teaching. At MASTERMIND ACADEMY in Nehru Nagar, 2nd Cross, Belagavi, she combines her HR background and teaching experience to train COMPETITIVE EXAM ASPIRANTS in English Grammar & Language Skills and guide KIDS, HOUSEWIVES, FRESHERS, JOB SEEKERS and STUDENTS across all four Spoken English levels — including the Interview Mastery with Personality Skill Development Program.',
+      bio: 'Laxmi (B.E) has 10+ years of prior professional experience working in HR, along with hands-on experience in teaching. At MASTERMIND ACADEMY in Nehru Nagar, 2nd Cross, Belagavi, she combines her HR background and teaching experience to train COMPETITIVE EXAM ASPIRANTS in English Grammar & Language Skills and guide KIDS, HOUSEWIVES, FRESHERS, JOB SEEKERS and STUDENTS across all five Spoken English levels — Kids, Beginner Level, Intermediate Level, Advanced Level, and the Interview Mastery with Personality Skill Development Program.',
       photo: '', // Optional real portrait path when available
     },
     {
@@ -808,7 +839,11 @@ export const siteConfig = {
         'B.E Core Subjects',
         'B.Com Core Subjects',
         'Diploma Core Subjects',
-        'Classes 6th to 10th — All Subjects (CBSE, ICSE, KVS & State Board)',
+        'Classes 6th to 10th — All Subjects',
+        'CBSE',
+        'ICSE',
+        'KVS',
+        'State Board',
       ],
       bio: 'Pooja (B.E) brings 3+ years of experience in core subjects to MASTERMIND ACADEMY in Nehru Nagar, 2nd Cross, Belagavi. She teaches core subjects for B.E, B.Com and Diploma students as well as all subjects for Classes 6th to 10th (CBSE, ICSE, KVS and State Board) with clear explanations, regular revision and personal attention.',
       photo: '', // Optional real portrait path when available
@@ -831,7 +866,7 @@ export const siteConfig = {
     {
       question: 'Who can join the Spoken English course?',
       answer:
-        'Spoken English is for everyone: KIDS, HOUSEWIVES, FRESHERS, JOB SEEKERS and STUDENTS. We offer four levels at MASTERMIND ACADEMY (Online and Offline available across India): Kids, Beginners or Intermediates, Advanced Level, and Interview Mastery with Personality Skill Development Program.',
+        'Spoken English is for everyone: KIDS, HOUSEWIVES, FRESHERS, JOB SEEKERS and STUDENTS. We offer five step-by-step levels at MASTERMIND ACADEMY (Online and Offline available across India): Kids, Beginner Level, Intermediate Level, Advanced Level, and Interview Mastery with Personality Skill Development Program.',
       category: 'spoken-english',
     },
     {
@@ -843,7 +878,7 @@ export const siteConfig = {
     {
       question: 'What courses are taught at MASTERMIND ACADEMY?',
       answer:
-        'MASTERMIND ACADEMY teaches four core courses (Online & Offline): (1) Competitive Exam English — Grammar & Language Skills (Complete Grammar Concepts, Exam-Oriented Practice, Mock Tests & Assessments), (2) Spoken English across 4 levels including Interview Mastery with Personality Skill Development Program, (3) B.E, B.Com & Diploma Core Subjects, and (4) Classes 6th to 10th All Subjects (CBSE, ICSE, KVS & State Board).',
+        'MASTERMIND ACADEMY teaches four core courses (Online & Offline): (1) Competitive Exam English — Grammar & Language Skills (Complete Grammar Concepts, Exam-Oriented Practice, Mock Tests & Assessments), (2) Spoken English across 5 levels (Kids, Beginner Level, Intermediate Level, Advanced Level & Interview Mastery with Personality Skill Development Program), (3) B.E, B.Com & Diploma Core Subjects, and (4) Classes 6th to 10th All Subjects (CBSE, ICSE, KVS & State Board).',
       category: 'general',
     },
     {
@@ -861,7 +896,7 @@ export const siteConfig = {
     {
       question: 'How long are the Spoken English courses?',
       answer:
-        'Spoken English runs 2 to 3 months depending on the level (Kids: 2 months; Beginners or Intermediates & Advanced Level: 2 to 3 months; Interview Mastery with Personality Skill Development Program: 2 months).',
+        'Spoken English runs 2 to 3 months depending on the level (Kids: 2 months; Beginner Level, Intermediate Level & Advanced Level: 2 to 3 months; Interview Mastery with Personality Skill Development Program: 2 months).',
       category: 'spoken-english',
     },
     {

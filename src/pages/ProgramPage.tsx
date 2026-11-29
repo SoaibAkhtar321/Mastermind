@@ -216,23 +216,35 @@ export function ProgramPage({ programId }: ProgramPageProps) {
             <Reveal>
               <div className="space-y-8">
                 <SectionHeading
-                  title="Spoken English — Four Levels"
+                  title="Spoken English — Five Step-by-Step Levels"
                   subtitle="Online and Offline available across India for every level."
                 />
 
-                {/* Highlighted Capitalized Audience Bullet Box */}
-                <div className="mx-auto max-w-3xl rounded-2xl bg-[var(--navy)] p-5 sm:p-6 text-white">
-                  <h3 className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--gold)]">
-                    Who Can Join Spoken English Classes
-                  </h3>
-                  <ul className="mt-3 grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-2 list-disc pl-5 text-sm sm:text-base font-extrabold tracking-wide text-white marker:text-[var(--gold)]">
-                    {SPOKEN_ENGLISH_AUDIENCE.map((group) => (
-                      <li key={group}>{group}</li>
-                    ))}
-                  </ul>
+                {/* Highlighted Capitalized Audience & 5 Levels Bullet Box */}
+                <div className="mx-auto max-w-4xl rounded-2xl bg-[var(--navy)] p-5 sm:p-6 text-white grid grid-cols-1 gap-5 sm:grid-cols-2">
+                  <div>
+                    <h3 className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--gold)]">
+                      Who Can Join Spoken English Classes
+                    </h3>
+                    <ul className="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 list-disc pl-5 text-sm sm:text-base font-extrabold tracking-wide text-white marker:text-[var(--gold)]">
+                      {SPOKEN_ENGLISH_AUDIENCE.map((group) => (
+                        <li key={group}>{group}</li>
+                      ))}
+                    </ul>
+                  </div>
+                  <div className="sm:border-l sm:border-white/15 sm:pl-6">
+                    <h3 className="text-xs font-bold uppercase tracking-[0.16em] text-[var(--gold)]">
+                      Five Step-by-Step Levels
+                    </h3>
+                    <ul className="mt-3 list-disc pl-5 space-y-1.5 text-sm sm:text-base font-bold text-white marker:text-[var(--gold)]">
+                      {program.batches.map((b) => (
+                        <li key={b.level}>{b.level}</li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
 
-                {/* 4 Level Cards with Bulleted Focus Points */}
+                {/* 5 Level Cards with Bulleted Focus Points */}
                 <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
                   {program.batches.map((batch, idx) => {
                     const isInterviewLevel = batch.level === INTERVIEW_PROGRAM_NAME;
@@ -384,19 +396,23 @@ export function ProgramPage({ programId }: ProgramPageProps) {
                   title={
                     program.id === 'competitive-exam-english'
                       ? 'What We Cover in Competitive Exam English'
-                      : 'What We Provide in This 2-Month Program'
+                      : program.id === 'school-tuition'
+                        ? 'What We Cover in Classes 6th to 10th'
+                        : 'What We Provide in This 2-Month Program'
                   }
                   subtitle={
                     program.id === 'competitive-exam-english'
                       ? 'Structured English grammar and language skills training for COMPETITIVE EXAM ASPIRANTS — Online & Offline available.'
-                      : 'Practical, hands-on training for COLLEGE STUDENTS, FRESHERS and JOB SEEKERS — Online and Offline available across India.'
+                      : program.id === 'school-tuition'
+                        ? 'All subjects and boards listed separately — Online and Offline available across India.'
+                        : 'Practical, hands-on training for COLLEGE STUDENTS, FRESHERS and JOB SEEKERS — Online and Offline available across India.'
                   }
                 />
                 <div className="card-coaching p-6 sm:p-8">
                   <ul className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 list-disc pl-5 text-base text-[var(--ink)] font-semibold marker:text-[var(--royal)]">
                     {program.curriculum.map((topic) => (
                       <li key={topic} className="leading-relaxed pl-1">
-                        {topic}
+                        <FormatOrdinals text={topic} />
                       </li>
                     ))}
                   </ul>

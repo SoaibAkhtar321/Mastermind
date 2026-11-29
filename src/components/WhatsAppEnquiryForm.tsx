@@ -6,7 +6,8 @@ import { sanitizeMultiLine, sanitizeSingleLine } from '../lib/security';
 export const ENQUIRY_PROGRAM_OPTIONS = [
   'Competitive Exam English (Grammar & Language Skills)',
   'Spoken English (Kids)',
-  'Spoken English (Beginners or Intermediates)',
+  'Spoken English (Beginner Level)',
+  'Spoken English (Intermediate Level)',
   'Spoken English (Advanced Level)',
   'Spoken English (Interview Mastery with Personality Skill Development Program)',
   'B.E, B.Com & Diploma (Core Subjects)',

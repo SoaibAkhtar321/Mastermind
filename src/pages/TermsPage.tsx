@@ -38,7 +38,7 @@ export function TermsPage() {
     {
       title: '2. Programs & Batch Formats',
       body: [
-        `${siteConfig.name} offers four educational tracks: (1) Competitive Exam English (Grammar & Language Skills — Complete Grammar Concepts, Exam-Oriented Practice, and Mock Tests & Assessments), (2) Spoken English Classes across four levels (Kids, Beginners or Intermediates, Advanced Level, and ${INTERVIEW_PROGRAM_NAME}), (3) Core Subjects for B.E, B.Com and Diploma college students, and (4) Classes 6th to 10th covering all subjects across CBSE, ICSE, KVS and State Board.`,
+        `${siteConfig.name} offers four educational tracks: (1) Competitive Exam English (Grammar & Language Skills — Complete Grammar Concepts, Exam-Oriented Practice, and Mock Tests & Assessments), (2) Spoken English Classes across five step-by-step levels (Kids, Beginner Level, Intermediate Level, Advanced Level, and ${INTERVIEW_PROGRAM_NAME}), (3) Core Subjects for B.E, B.Com and Diploma college students, and (4) Classes 6th to 10th covering all subjects across CBSE, ICSE, KVS and State Board.`,
         `Institute hours are ${siteConfig.timings}. Both Online (across India) and Offline (at our Nehru Nagar, 2nd Cross, Belagavi centre) options are available.`,
       ],
     },
