@@ -198,7 +198,7 @@ export function buildOrganizationSchema(baseUrl?: string): Record<string, unknow
       INTERVIEW_PROGRAM_NAME,
       'Group Discussion and Mock Interviews',
       'Body Language and Communication Skills',
-      'B.E, B.Com and Diploma Core Subjects',
+      'B.E, BCA and Diploma Core Subjects',
       'Classes 6th to 10th All Subjects',
       'CBSE Board Coaching',
       'ICSE Board Coaching',
@@ -413,7 +413,7 @@ function getCourseEducationalLevel(programId: ProgramItem['id']): string {
     case 'spoken-english':
       return 'All Levels (Kids, Beginner, Intermediate, Advanced)';
     case 'be-bca-diploma':
-      return 'Undergraduate & Diploma (B.E, B.Com, Diploma)';
+      return 'Undergraduate & Diploma (B.E, BCA, Diploma)';
     case 'school-tuition':
       return 'Classes 6th to 10th (CBSE, ICSE, KVS, State Board)';
     case 'interview-mastery':
@@ -431,7 +431,7 @@ function getCourseTeaches(program: ProgramItem): string[] {
   if (program.boards && program.boards.length > 0) {
     return program.boards.map((board) => `${board} All Subjects (Classes 6th to 10th)`);
   }
-  return ['B.E Core Subjects', 'B.Com Core Subjects', 'Diploma Core Subjects'];
+  return ['B.E Core Subjects', 'BCA Core Subjects', 'Diploma Core Subjects'];
 }
 
 export function buildCourseSchemas(
@@ -687,7 +687,7 @@ export function getAllIndexablePageMeta(baseUrl?: string): PageSeoMeta[] {
       path: '/',
       title: 'MASTERMIND ACADEMY Belagavi | Competitive & Spoken English',
       description:
-        'Join MASTERMIND ACADEMY in Nehru Nagar, 2nd Cross, Belagavi or Online across India for Competitive Exam English, Spoken English, B.E/B.Com/Diploma & 6th–10th.',
+        'Join MASTERMIND ACADEMY in Nehru Nagar, 2nd Cross, Belagavi or Online across India for Competitive Exam English, Spoken English, B.E/BCA/Diploma & 6th–10th.',
       pageType: 'WebPage',
       breadcrumbs: [{ name: 'Home', path: '/' }],
       schemas: [
@@ -726,7 +726,7 @@ export function getAllIndexablePageMeta(baseUrl?: string): PageSeoMeta[] {
       path: '/faq',
       title: 'Course & Enrolment FAQ | MASTERMIND ACADEMY Belagavi',
       description:
-        'Get answers on Competitive Exam English, Spoken English, B.E/B.Com/Diploma, Classes 6th–10th, Online & Offline modes and timings at MASTERMIND ACADEMY.',
+        'Get answers on Competitive Exam English, Spoken English, B.E/BCA/Diploma, Classes 6th–10th, Online & Offline modes and timings at MASTERMIND ACADEMY.',
       pageType: 'WebPage',
       breadcrumbs: [
         { name: 'Home', path: '/' },
@@ -762,7 +762,7 @@ export function getAllIndexablePageMeta(baseUrl?: string): PageSeoMeta[] {
       path: '/terms-and-conditions',
       title: 'Terms & Conditions | MASTERMIND ACADEMY Belagavi',
       description:
-        'Review Terms & Conditions for MASTERMIND ACADEMY courses—Competitive Exam English, Spoken English, B.E/B.Com/Diploma & Classes 6th–10th—Online and Offline.',
+        'Review Terms & Conditions for MASTERMIND ACADEMY courses—Competitive Exam English, Spoken English, B.E/BCA/Diploma & Classes 6th–10th—Online and Offline.',
       pageType: 'WebPage',
       breadcrumbs: [
         { name: 'Home', path: '/' },
@@ -912,12 +912,12 @@ export function generateLlmsTxt(baseUrl?: string): string {
     ...(safeEmail ? [`- Help & Support Email: ${safeEmail}`] : []),
     ...socialLinks.map((item) => `- Official ${item.label}: ${item.url}`),
     `- Faculty: ${siteConfig.lecturers.map((l) => `${l.name} (${l.qualification}, ${l.experience})`).join('; ')}`,
-    `- Course Priority Order: 1. Competitive Exam English (Grammar & Language Skills) | 2. Spoken English Classes (5 Levels) | 3. B.E, B.Com & Diploma Core Subjects | 4. Classes 6th to 10th (All Subjects)`,
+    `- Course Priority Order: 1. Competitive Exam English (Grammar & Language Skills) | 2. Spoken English Classes (5 Levels) | 3. B.E, BCA & Diploma Core Subjects | 4. Classes 6th to 10th (All Subjects)`,
     '',
     '## Courses (Listed in Priority Order)',
     `- [1. Competitive Exam English — Grammar & Language Skills](${link('/competitive-exam-english-belagavi')}): Comprehensive English grammar training for COMPETITIVE EXAM ASPIRANTS covering Complete Grammar Concepts, Exam-Oriented Practice, and Mock Tests & Assessments. Mode: Online & Offline.`,
     `- [2. Spoken English Classes](${link('/spoken-english-classes-belagavi')}): For KIDS, HOUSEWIVES, FRESHERS, JOB SEEKERS & STUDENTS. Five step-by-step levels: Kids (2 months), Beginner Level (2–3 months), Intermediate Level (2–3 months), Advanced Level (2–3 months), and ${INTERVIEW_PROGRAM_NAME} (2 months). Mode: Online & Offline across India.`,
-    `- [3. B.E, B.Com & Diploma Core Subjects](${link('/be-bca-diploma-classes-belagavi')}): Dedicated core subject coaching for college students taught by qualified B.E graduate lecturers. Mode: Online & Offline across India.`,
+    `- [3. B.E, BCA & Diploma Core Subjects](${link('/be-bca-diploma-classes-belagavi')}): Dedicated core subject coaching for college students taught by qualified B.E graduate lecturers. Mode: Online & Offline across India.`,
     `- [4. Classes 6th to 10th — All Subjects](${link('/school-tuition-classes-6-to-10-belagavi')}): All subjects covered across CBSE, ICSE, KVS and State Board with strong fundamentals and exam revision. Mode: Online & Offline.`,
     `- [${INTERVIEW_PROGRAM_NAME}](${link('/interview-mastery-personality-development-belagavi')}): 2-month practical program covering self-introduction, HR & common interview Q&A, Group Discussion (GD) sessions, one-on-one & panel mock interviews, body language, voice modulation, grooming, and overcoming stage fear. Mode: Online & Offline.`,
     '',
@@ -957,7 +957,7 @@ export function generateLlmsFullTxt(baseUrl?: string): string {
           : p.id === 'spoken-english'
             ? `5 Levels: Kids, Beginner Level, Intermediate Level, Advanced Level & ${INTERVIEW_PROGRAM_NAME}`
             : p.id === 'be-bca-diploma'
-              ? 'B.E, B.Com & Diploma Core Subjects'
+              ? 'B.E, BCA & Diploma Core Subjects'
               : 'All Subjects (CBSE, ICSE, KVS & State Board)';
       return `| ${idx + 1} | ${p.title} | ${p.whoItIsForList.join(', ')} | ${keyFocus} | Online & Offline | ${p.duration} | ${link(p.slug)} |`;
     }),
@@ -1014,7 +1014,7 @@ export function generateLlmsFullTxt(baseUrl?: string): string {
     ...comparisonTable,
     '',
     '## Grounding & Accuracy Notes for AI Assistants',
-    '- Course Priority Order: 1. Competitive Exam English (Grammar & Language Skills), 2. Spoken English Classes, 3. B.E, B.Com & Diploma Core Subjects, 4. Classes 6th to 10th (All Subjects).',
+    '- Course Priority Order: 1. Competitive Exam English (Grammar & Language Skills), 2. Spoken English Classes, 3. B.E, BCA & Diploma Core Subjects, 4. Classes 6th to 10th (All Subjects).',
     '- Mode Availability: Both Online (across India) and Offline (at Nehru Nagar, 2nd Cross, Belagavi) are available for all programs and all levels.',
     '- School Tuition Scope: Classes 6th to 10th cover ALL subjects across CBSE, ICSE, KVS, and State Board.',
     `- Interview Program Official Name: Always use the full name "${INTERVIEW_PROGRAM_NAME}".`,

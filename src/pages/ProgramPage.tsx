@@ -469,9 +469,9 @@ export function ProgramPage({ programId }: ProgramPageProps) {
                       ],
                     },
                     {
-                      title: 'B.Com Core Subjects',
+                      title: 'BCA Core Subjects',
                       points: [
-                        'Core commerce & accounting concepts',
+                        'Core computer applications & programming concepts',
                         'Regular practice & revision',
                         'Personal doubt resolution',
                       ],

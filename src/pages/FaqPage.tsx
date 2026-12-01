@@ -39,7 +39,7 @@ export function FaqPage() {
     path: '/faq',
     title: 'Course & Enrolment FAQ | MASTERMIND ACADEMY Belagavi',
     description:
-      'Get answers on Competitive Exam English, Spoken English, B.E/B.Com/Diploma, Classes 6th–10th, Online & Offline modes and timings at MASTERMIND ACADEMY.',
+      'Get answers on Competitive Exam English, Spoken English, B.E/BCA/Diploma, Classes 6th–10th, Online & Offline modes and timings at MASTERMIND ACADEMY.',
     pageType: 'WebPage',
     breadcrumbs,
     schemas,
@@ -69,7 +69,7 @@ export function FaqPage() {
             data-aeo-summary="true"
             className="mx-auto max-w-2xl text-base sm:text-lg text-white/90"
           >
-            <FormatOrdinals text="Clear answers on Competitive Exam English, Spoken English (5 levels), B.E, B.Com & Diploma core subjects, Classes 6th to 10th all subjects, Online & Offline classes across India, and timings (7:00 AM to 8:30 PM)." />
+            <FormatOrdinals text="Clear answers on Competitive Exam English, Spoken English (5 levels), B.E, BCA & Diploma core subjects, Classes 6th to 10th all subjects, Online & Offline classes across India, and timings (7:00 AM to 8:30 PM)." />
           </p>
         </div>
       </section>

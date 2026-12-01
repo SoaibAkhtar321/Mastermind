@@ -112,11 +112,11 @@ const posterCardStyles: Record<
     subClass: 'text-[var(--gold)]',
     curveFill: '#E9BF5A',
     btnClass: 'bg-[var(--gold)] text-[var(--ink)]',
-    posterTitle: 'B.E, B.COM & DIPLOMA',
+    posterTitle: 'B.E, BCA & DIPLOMA',
     posterSub: 'Core Subjects · Online & Offline',
     bulletItems: [
       'B.E Core Subjects',
-      'B.Com Core Subjects',
+      'BCA Core Subjects',
       'Diploma Core Subjects',
       'Qualified B.E Graduate Lecturers',
     ],
@@ -165,7 +165,7 @@ const levelIcons = [Smile, BookOpen, MessageSquare, Award, Briefcase];
 const glanceTabOrder: { id: ProgramItem['id']; label: string }[] = [
   { id: 'competitive-exam-english', label: 'Competitive Exam English' },
   { id: 'spoken-english', label: 'Spoken English' },
-  { id: 'be-bca-diploma', label: 'B.E, B.Com & Diploma' },
+  { id: 'be-bca-diploma', label: 'B.E, BCA & Diploma' },
   { id: 'school-tuition', label: 'Classes 6th to 10th' },
 ];
 
@@ -186,7 +186,7 @@ export function HomePage() {
     path: '/',
     title: 'MASTERMIND ACADEMY Belagavi | Competitive & Spoken English',
     description:
-      'Join MASTERMIND ACADEMY in Nehru Nagar, 2nd Cross, Belagavi or Online across India for Competitive Exam English, Spoken English, B.E/B.Com/Diploma & 6th–10th.',
+      'Join MASTERMIND ACADEMY in Nehru Nagar, 2nd Cross, Belagavi or Online across India for Competitive Exam English, Spoken English, B.E/BCA/Diploma & 6th–10th.',
     pageType: 'WebPage',
     breadcrumbs,
     schemas,
@@ -208,7 +208,7 @@ export function HomePage() {
       ? activeProgram.batches.map((b) => b.level)
       : activeProgram.curriculum?.length
         ? activeProgram.curriculum.slice(0, 4)
-        : ['B.E Core Subjects', 'B.Com Core Subjects', 'Diploma Core Subjects'];
+        : ['B.E Core Subjects', 'BCA Core Subjects', 'Diploma Core Subjects'];
 
   const activeBoardsLabel = activeProgram.boards?.length
     ? 'Subjects & Boards'

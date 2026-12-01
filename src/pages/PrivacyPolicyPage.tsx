@@ -168,7 +168,7 @@ export function PrivacyPolicyPage() {
                         Course Preference, Class/Stream &amp; Optional Message
                       </td>
                       <td className="px-4 py-3">
-                        <FormatOrdinals text="Recommending the suitable Spoken English level, Classes 6th to 10th all subjects batch, or B.E / B.Com / Diploma core subject batch." />
+                        <FormatOrdinals text="Recommending the suitable Spoken English level, Classes 6th to 10th all subjects batch, or B.E / BCA / Diploma core subject batch." />
                       </td>
                     </tr>
                     <tr>

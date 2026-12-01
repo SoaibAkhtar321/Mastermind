@@ -206,7 +206,7 @@ export function AboutPage() {
             <FormatOrdinals text="Visit Our Centre at Nehru Nagar, 2nd Cross, Belagavi" />
           </h2>
           <p className="mx-auto max-w-xl text-base text-white/90">
-            <FormatOrdinals text="Open 7:00 AM to 8:30 PM (Online and Offline available across India). Speak with Laxmi or Pooja about Competitive Exam English, Spoken English, B.E, B.Com & Diploma core subjects, or Classes 6th to 10th all subjects." />
+            <FormatOrdinals text="Open 7:00 AM to 8:30 PM (Online and Offline available across India). Speak with Laxmi or Pooja about Competitive Exam English, Spoken English, B.E, BCA & Diploma core subjects, or Classes 6th to 10th all subjects." />
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
             <button

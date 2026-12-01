@@ -17,7 +17,7 @@
  * 8.  social.youtube               : Full YouTube channel URL
  * 9.  social.others                : Any other verified directory or social profile URLs
  * 10. lecturers[].photo            : Optional real portrait photo for Laxmi (B.E) and Pooja (B.E)
- * 11. programs (be-bca-diploma).subjects : Confirmed individual subject list for B.E, B.Com and Diploma
+ * 11. programs (be-bca-diploma).subjects : Confirmed individual subject list for B.E, BCA and Diploma
  * 12. mediaSlots.*                 : Real classroom or centre photos (replace WebP files in /public/images/)
  * 13. testimonials                 : Real, verified student or parent reviews (section stays hidden while empty)
  * 14. galleryImages                : Real classroom or campus photos with descriptive alt text
@@ -185,9 +185,9 @@ export const siteConfig = {
   tagline: 'Learn · Practice · Excel',
   subline: 'Education is food to a hungry soul.',
   canonicalDescription:
-    'MASTERMIND ACADEMY is a coaching institute in Nehru Nagar, 2nd Cross, Belagavi, Karnataka (open 7:00 AM to 8:30 PM), offering Online and Offline classes across Belagavi and India across four dedicated programs: Competitive Exam English (Grammar & Language Skills for competitive examinations), Spoken English classes across 5 levels (Kids, Beginner Level, Intermediate Level, Advanced Level, and Interview Mastery with Personality Skill Development Program), core subjects for B.E, B.Com and Diploma students, and all subjects for Classes 6th to 10th (CBSE, ICSE, KVS and State Board).',
-  lastUpdated: 'November 2026',
-  lastUpdatedIso: '2026-11-29',
+    'MASTERMIND ACADEMY is a coaching institute in Nehru Nagar, 2nd Cross, Belagavi, Karnataka (open 7:00 AM to 8:30 PM), offering Online and Offline classes across Belagavi and India across four dedicated programs: Competitive Exam English (Grammar & Language Skills for competitive examinations), Spoken English classes across 5 levels (Kids, Beginner Level, Intermediate Level, Advanced Level, and Interview Mastery with Personality Skill Development Program), core subjects for B.E, BCA and Diploma students, and all subjects for Classes 6th to 10th (CBSE, ICSE, KVS and State Board).',
+  lastUpdated: 'December 2026',
+  lastUpdatedIso: '2026-12-01',
 
   // Recoloured official logo on clean white background + original file fallback
   brand: {
@@ -200,7 +200,7 @@ export const siteConfig = {
   tickerMessages: [
     'NOW TEACHING: COMPETITIVE EXAM ENGLISH · GRAMMAR & LANGUAGE SKILLS (ONLINE & OFFLINE)',
     'SPOKEN ENGLISH · ONLINE AND OFFLINE AVAILABLE ACROSS INDIA',
-    'CORE SUBJECTS FOR B.E, B.COM & DIPLOMA',
+    'CORE SUBJECTS FOR B.E, BCA & DIPLOMA',
     'CLASSES 6TH TO 10TH · ALL SUBJECTS (CBSE, ICSE, KVS, STATE BOARD)',
     'INTERVIEW MASTERY WITH PERSONALITY SKILL DEVELOPMENT PROGRAM',
     'NEHRU NAGAR, 2ND CROSS, BELAGAVI · OPEN 7:00 AM TO 8:30 PM',
@@ -225,7 +225,7 @@ export const siteConfig = {
     studySpaceVisual: '/images/study-space.webp',
   },
 
-  // 4 HTML/CSS Poster Banner Slides for the Home Hero Carousel (Priority Order: 1. Competitive Exam English, 2. Spoken English, 3. B.E/B.Com/Diploma, 4. Classes 6th to 10th)
+  // 4 HTML/CSS Poster Banner Slides for the Home Hero Carousel (Priority Order: 1. Competitive Exam English, 2. Spoken English, 3. B.E/BCA/Diploma, 4. Classes 6th to 10th)
   bannerSlides: [
     {
       id: 'slide-competitive-exam-english',
@@ -273,12 +273,12 @@ export const siteConfig = {
       id: 'slide-college-classes',
       programId: 'be-bca-diploma',
       eyebrow: 'COLLEGE COACHING · CORE SUBJECTS · ONLINE & OFFLINE',
-      headline: 'B.E, B.COM & DIPLOMA',
+      headline: 'B.E, BCA & DIPLOMA',
       subline: 'Core subjects taught by qualified B.E graduate lecturers.',
-      pills: ['B.E Core Subjects', 'B.Com Core Subjects', 'Diploma Core Subjects'],
+      pills: ['B.E Core Subjects', 'BCA Core Subjects', 'Diploma Core Subjects'],
       ctaLabel: 'Learn More',
       ctaHref: '/be-bca-diploma-classes-belagavi',
-      enquiryProgram: 'B.E, B.Com & Diploma (Core Subjects)',
+      enquiryProgram: 'B.E, BCA & Diploma (Core Subjects)',
       image: '/images/college-support.webp',
       imageAlt: 'College learners collaborating over technical notebooks and a laptop',
       transparentCutout: false,
@@ -306,7 +306,7 @@ export const siteConfig = {
       display: '4',
       countTarget: 4,
       label: 'Focused Courses',
-      sublabel: 'Competitive Exam English, Spoken English, B.E/B.Com/Diploma & Classes 6th–10th',
+      sublabel: 'Competitive Exam English, Spoken English, B.E/BCA/Diploma & Classes 6th–10th',
     },
     {
       id: 'levels',
@@ -383,11 +383,11 @@ export const siteConfig = {
   hero: {
     headline: 'Confidence in English. Strength in studies. Readiness for competitive exams and interviews.',
     subcopy:
-      'At MASTERMIND ACADEMY in Nehru Nagar, 2nd Cross, Belagavi (Online and Offline available across India), we offer Competitive Exam English (Grammar & Language Skills), Spoken English classes (5 levels including Beginner, Intermediate, Advanced & Interview Mastery with Personality Skill Development Program), core subjects for B.E, B.Com and Diploma students, and all subjects for Classes 6th to 10th.',
+      'At MASTERMIND ACADEMY in Nehru Nagar, 2nd Cross, Belagavi (Online and Offline available across India), we offer Competitive Exam English (Grammar & Language Skills), Spoken English classes (5 levels including Beginner, Intermediate, Advanced & Interview Mastery with Personality Skill Development Program), core subjects for B.E, BCA and Diploma students, and all subjects for Classes 6th to 10th.',
     highlights: [
       'Competitive Exam English — Grammar & Language Skills (Complete Grammar Concepts, Exam-Oriented Practice, Mock Tests & Assessments)',
       'Spoken English (Kids, Beginner Level, Intermediate Level, Advanced Level & Interview Mastery with Personality Skill Development Program)',
-      'Core subjects for B.E, B.Com and Diploma students',
+      'Core subjects for B.E, BCA and Diploma students',
       'Classes 6th to 10th — All Subjects (CBSE, ICSE, KVS, State Board)',
       'Online and Offline available across India · Open 7:00 AM to 8:30 PM',
     ],
@@ -395,7 +395,7 @@ export const siteConfig = {
 
   about: {
     story:
-      'MASTERMIND ACADEMY is a learning centre in Nehru Nagar, 2nd Cross, Belagavi, open from 7:00 AM to 8:30 PM with Online and Offline options available across India. Built around one simple idea — students learn best when they practise, not just listen — our classes are small and personal. Every student gets attention, every doubt gets answered, and every session gives them a chance to speak, write and think for themselves. Whether an aspirant is preparing English grammar for competitive exams, building Spoken English fluency, mastering B.E, B.Com or Diploma core subjects, or studying all subjects from Class 6th to 10th, we work at their pace until they feel ready.',
+      'MASTERMIND ACADEMY is a learning centre in Nehru Nagar, 2nd Cross, Belagavi, open from 7:00 AM to 8:30 PM with Online and Offline options available across India. Built around one simple idea — students learn best when they practise, not just listen — our classes are small and personal. Every student gets attention, every doubt gets answered, and every session gives them a chance to speak, write and think for themselves. Whether an aspirant is preparing English grammar for competitive exams, building Spoken English fluency, mastering B.E, BCA or Diploma core subjects, or studying all subjects from Class 6th to 10th, we work at their pace until they feel ready.',
     approach: [
       {
         step: '01',
@@ -426,7 +426,7 @@ export const siteConfig = {
     {
       title: 'Four focused competitive, communication & academic tracks',
       detail:
-        'Competitive Exam English (Grammar & Language Skills), Spoken English classes across 5 levels (Kids, Beginner Level, Intermediate Level, Advanced Level, and Interview Mastery with Personality Skill Development Program), core subjects for B.E, B.Com and Diploma students, and all subjects from Class 6th to 10th (CBSE, ICSE, KVS, State Board).',
+        'Competitive Exam English (Grammar & Language Skills), Spoken English classes across 5 levels (Kids, Beginner Level, Intermediate Level, Advanced Level, and Interview Mastery with Personality Skill Development Program), core subjects for B.E, BCA and Diploma students, and all subjects from Class 6th to 10th (CBSE, ICSE, KVS, State Board).',
     },
     {
       title: 'Online and Offline available across India',
@@ -452,10 +452,10 @@ export const siteConfig = {
 
   homeAtAGlance: {
     whoItIsFor:
-      'COMPETITIVE EXAM ASPIRANTS, Spoken English learners (KIDS, HOUSEWIVES, FRESHERS, JOB SEEKERS, STUDENTS), College students (B.E, B.Com, Diploma Core Subjects), and School students (Classes 6th to 10th — All Subjects)',
+      'COMPETITIVE EXAM ASPIRANTS, Spoken English learners (KIDS, HOUSEWIVES, FRESHERS, JOB SEEKERS, STUDENTS), College students (B.E, BCA, Diploma Core Subjects), and School students (Classes 6th to 10th — All Subjects)',
     mode: 'Online and Offline available (Nehru Nagar, 2nd Cross, Belagavi & Across India)',
     duration:
-      'Structured exam-oriented batches for Competitive Exam English; 2 to 3 months for Spoken English (5 levels); ongoing academic support for B.E, B.Com & Diploma and Classes 6th to 10th',
+      'Structured exam-oriented batches for Competitive Exam English; 2 to 3 months for Spoken English (5 levels); ongoing academic support for B.E, BCA & Diploma and Classes 6th to 10th',
     location: 'Nehru Nagar, 2nd Cross, Belagavi, Karnataka 590010 & Online across India',
     howToEnrol: 'Call 90194 16236 or 81239 50627, send a WhatsApp enquiry, or visit the centre',
   },
@@ -641,28 +641,28 @@ export const siteConfig = {
     {
       id: 'be-bca-diploma',
       slug: '/be-bca-diploma-classes-belagavi',
-      shortTitle: 'B.E, B.Com & Diploma (Core Subjects)',
-      title: 'Core Subjects for B.E, B.Com and Diploma Students',
-      seoTitle: 'B.E, B.Com & Diploma Core Coaching | MASTERMIND ACADEMY',
+      shortTitle: 'B.E, BCA & Diploma (Core Subjects)',
+      title: 'Core Subjects for B.E, BCA and Diploma Students',
+      seoTitle: 'B.E, BCA & Diploma Core Coaching | MASTERMIND ACADEMY',
       seoDescription:
-        'Dedicated core subject coaching for B.E, B.Com & Diploma students by B.E lecturers at MASTERMIND ACADEMY Belagavi. Online & Offline available. Call today.',
-      h1: 'Core Subjects for B.E, B.Com and Diploma Students',
+        'Dedicated core subject coaching for B.E, BCA & Diploma students by B.E lecturers at MASTERMIND ACADEMY Belagavi. Online & Offline available. Call today.',
+      h1: 'Core Subjects for B.E, BCA and Diploma Students',
       summary:
-        'Dedicated core subject coaching for college students pursuing B.E, B.Com and Diploma courses, taught by qualified B.E graduate lecturers — Online and Offline available.',
-      whoItIsFor: 'COLLEGE STUDENTS pursuing B.E, B.Com and Diploma courses',
+        'Dedicated core subject coaching for college students pursuing B.E, BCA and Diploma courses, taught by qualified B.E graduate lecturers — Online and Offline available.',
+      whoItIsFor: 'COLLEGE STUDENTS pursuing B.E, BCA and Diploma courses',
       whoItIsForList: [
         'B.E (ENGINEERING) STUDENTS',
-        'B.COM STUDENTS',
+        'BCA STUDENTS',
         'DIPLOMA STUDENTS',
       ],
       mode: 'Online and Offline available (Nehru Nagar, 2nd Cross, Belagavi & Across India · Open 7:00 AM to 8:30 PM)',
       duration: 'Semester-aligned core subject coaching',
       subjects: [], // Hidden in UI until individual subject list is confirmed
       whatsappMessage:
-        'Hello MASTERMIND ACADEMY, I would like to ask about core subject classes for B.E / B.Com / Diploma students (Online / Offline).',
+        'Hello MASTERMIND ACADEMY, I would like to ask about core subject classes for B.E / BCA / Diploma students (Online / Offline).',
       atAGlance: {
-        whoItIsFor: 'B.E, B.Com and Diploma COLLEGE STUDENTS',
-        whoItIsForList: ['B.E STUDENTS', 'B.COM STUDENTS', 'DIPLOMA STUDENTS'],
+        whoItIsFor: 'B.E, BCA and Diploma COLLEGE STUDENTS',
+        whoItIsForList: ['B.E STUDENTS', 'BCA STUDENTS', 'DIPLOMA STUDENTS'],
         mode: 'Online and Offline available (7:00 AM to 8:30 PM)',
         duration: 'Ongoing core subject academic coaching',
         location: 'Nehru Nagar, 2nd Cross, Belagavi, Karnataka 590010 & Online across India',
@@ -671,11 +671,11 @@ export const siteConfig = {
       aeoSections: [
         {
           question:
-            'Does MASTERMIND ACADEMY teach core subjects for B.E, B.Com and Diploma students?',
+            'Does MASTERMIND ACADEMY teach core subjects for B.E, BCA and Diploma students?',
           directAnswer:
-            'Yes, MASTERMIND ACADEMY in Nehru Nagar, 2nd Cross, Belagavi offers dedicated coaching in core subjects for B.E, B.Com and Diploma students — with Online and Offline options available across India. Taught by qualified B.E graduate lecturers, including Pooja (B.E) with 3+ years of experience in core subjects, sessions focus on clear fundamentals, problem solving and exam readiness.',
+            'Yes, MASTERMIND ACADEMY in Nehru Nagar, 2nd Cross, Belagavi offers dedicated coaching in core subjects for B.E, BCA and Diploma students — with Online and Offline options available across India. Taught by qualified B.E graduate lecturers, including Pooja (B.E) with 3+ years of experience in core subjects, sessions focus on clear fundamentals, problem solving and exam readiness.',
           detail:
-            'Call or message us on WhatsApp with your stream (B.E, B.Com or Diploma) and semester to check current subject batches and timings between 7:00 AM and 8:30 PM.',
+            'Call or message us on WhatsApp with your stream (B.E, BCA or Diploma) and semester to check current subject batches and timings between 7:00 AM and 8:30 PM.',
         },
       ],
       relatedSlugs: [
@@ -834,10 +834,10 @@ export const siteConfig = {
       qualification: 'B.E',
       role: 'Lecturer, MASTERMIND ACADEMY',
       experience: '3+ years of experience in core subjects',
-      focusArea: 'B.E, B.Com & Diploma Core Subjects & Classes 6th to 10th (All Subjects)',
+      focusArea: 'B.E, BCA & Diploma Core Subjects & Classes 6th to 10th (All Subjects)',
       teachesList: [
         'B.E Core Subjects',
-        'B.Com Core Subjects',
+        'BCA Core Subjects',
         'Diploma Core Subjects',
         'Classes 6th to 10th — All Subjects',
         'CBSE',
@@ -845,7 +845,7 @@ export const siteConfig = {
         'KVS',
         'State Board',
       ],
-      bio: 'Pooja (B.E) brings 3+ years of experience in core subjects to MASTERMIND ACADEMY in Nehru Nagar, 2nd Cross, Belagavi. She teaches core subjects for B.E, B.Com and Diploma students as well as all subjects for Classes 6th to 10th (CBSE, ICSE, KVS and State Board) with clear explanations, regular revision and personal attention.',
+      bio: 'Pooja (B.E) brings 3+ years of experience in core subjects to MASTERMIND ACADEMY in Nehru Nagar, 2nd Cross, Belagavi. She teaches core subjects for B.E, BCA and Diploma students as well as all subjects for Classes 6th to 10th (CBSE, ICSE, KVS and State Board) with clear explanations, regular revision and personal attention.',
       photo: '', // Optional real portrait path when available
     },
   ] as Lecturer[],
@@ -878,7 +878,7 @@ export const siteConfig = {
     {
       question: 'What courses are taught at MASTERMIND ACADEMY?',
       answer:
-        'MASTERMIND ACADEMY teaches four core courses (Online & Offline): (1) Competitive Exam English — Grammar & Language Skills (Complete Grammar Concepts, Exam-Oriented Practice, Mock Tests & Assessments), (2) Spoken English across 5 levels (Kids, Beginner Level, Intermediate Level, Advanced Level & Interview Mastery with Personality Skill Development Program), (3) B.E, B.Com & Diploma Core Subjects, and (4) Classes 6th to 10th All Subjects (CBSE, ICSE, KVS & State Board).',
+        'MASTERMIND ACADEMY teaches four core courses (Online & Offline): (1) Competitive Exam English — Grammar & Language Skills (Complete Grammar Concepts, Exam-Oriented Practice, Mock Tests & Assessments), (2) Spoken English across 5 levels (Kids, Beginner Level, Intermediate Level, Advanced Level & Interview Mastery with Personality Skill Development Program), (3) B.E, BCA & Diploma Core Subjects, and (4) Classes 6th to 10th All Subjects (CBSE, ICSE, KVS & State Board).',
       category: 'general',
     },
     {
@@ -902,7 +902,7 @@ export const siteConfig = {
     {
       question: 'Do you offer core subject coaching for college students?',
       answer:
-        'Yes. MASTERMIND ACADEMY offers dedicated coaching in core subjects for B.E, B.Com and Diploma students (Online and Offline available).',
+        'Yes. MASTERMIND ACADEMY offers dedicated coaching in core subjects for B.E, BCA and Diploma students (Online and Offline available).',
       category: 'general',
     },
     {

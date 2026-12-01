@@ -10,7 +10,7 @@ export const ENQUIRY_PROGRAM_OPTIONS = [
   'Spoken English (Intermediate Level)',
   'Spoken English (Advanced Level)',
   'Spoken English (Interview Mastery with Personality Skill Development Program)',
-  'B.E, B.Com & Diploma (Core Subjects)',
+  'B.E, BCA & Diploma (Core Subjects)',
   'Classes 6th to 10th (All Subjects)',
   'General Enquiry',
 ] as const;

@@ -48,7 +48,7 @@ const programMeta: Record<
   },
   'be-bca-diploma': {
     icon: GraduationCap,
-    focusLine: 'Core subjects for B.E, B.Com and Diploma college students',
+    focusLine: 'Core subjects for B.E, BCA and Diploma college students',
   },
   'school-tuition': {
     icon: BookOpen,
